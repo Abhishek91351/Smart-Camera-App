@@ -1,16 +1,94 @@
-# React + Vite
+# Smart Camera for Object Recognition
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based AI-powered camera application that uses a webcam to capture images, recognize objects, and provide useful descriptions. It combines AI-based image understanding with text-to-speech functionality to create an interactive experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Live Camera Access:** Capture images using the device webcam.
+- **Object Recognition:** Analyze captured images using AI APIs.
+- **AI-Powered Descriptions:** Generate information about detected objects.
+- **Text-to-Speech:** Convert AI-generated descriptions into audio.
+- **Interactive Interface:** Simple and user-friendly React interface.
+- **Real-Time Interaction:** Capture, analyze, and listen to object descriptions.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript
+- HTML5 & CSS3
+- Gemini API
+- Web Camera API
+- Text-to-Speech API
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+Smart-Camera-App/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+*Update the structure to match your actual project files.*
+
+## Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repository-url>
+cd Smart-Camera-App
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file in the project root:
+
+```env
+VITE_GEMINI_API_KEY=your_gemini_api_key
+```
+
+Keep your API key private and do not commit your `.env` file.
+
+### 4. Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## How It Works
+
+1. Open the application and allow webcam access.
+2. Capture an image using the camera.
+3. Send the captured image to the AI API for analysis.
+4. Display the generated object description.
+5. Use text-to-speech to listen to the description.
+
+## Future Enhancements
+
+- Improve real-time object detection.
+- Support multiple object recognition.
+- Add multilingual voice descriptions.
+- Improve camera performance and accessibility.
+- Add image history and saved results.
+
+## Author
+
+**Abhishek Yadav**
+
+- GitHub: [Abhishek91351](https://github.com/Abhishek91351)
